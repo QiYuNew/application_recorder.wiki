@@ -6,13 +6,13 @@
 - [Under the hood](#under-the-hood)
 ---
 ## User Manual
-1. There are 2 Sheets.
+**1. There are 2 Sheets**
 
 - To check all the records, please go to Sheet1.
 
 - To insert a new record, please go to Sheet2.
 
-2. Insert a new record
+**2. Insert a new record**
 - There are 5 fields, the only one you should focus on is the first one.
 - I recommend using the company name concatenate to the position title for the first field. Like "apple-software developer".
 - The "method" field is a drop-down menu. You can choose the way to apply for a job.
@@ -23,22 +23,22 @@
 ![2](images/2.png)
 
 
-3. You can find all the records in Sheet1
+**3. You can find all the records in Sheet1**
 ![3](images/3.png)
 
 
-4. The script I wrote will check for possible duplicate "companyName+positionTitle" and pop up a warning.
+**4. The script I wrote will check for possible duplicate "companyName+positionTitle" and pop up a warning.**
 - No: ignore the duplicate, insert a new record.
 - Cancel: insert nothing.
 - Yes: update the rest of the four fields.
 ![4](images/4.png)
 ---
 ## Under the hood
-1. The formats of the 5 input fields in Sheet2
+**1. The formats of the 5 input fields in Sheet2**
 - "date" is Text
 - the rest of the fields are General
 
-2. click "Developer Tab" and choose "Visual Basic", you will see the script.
+**2. click "Developer Tab" and choose "Visual Basic", you will see the script.**
 - Please check the Microsoft Docs to enable the Developer Tab.
 - If you have any questions, please email qiyunewATgmail.com.
 ![5](images/5.png)
