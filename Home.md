@@ -22,7 +22,7 @@
 - You don't need to change the "date" field, the date will be generated automatically. The format for "date" is text/string, feel free to paste your old records. There is no date-converting issue.
 - The "password" & "note" fields are optional.
 
-<img src="images/1.png" width="47%"><img src="images/2.png" width="50%">
+<img src="images/1.png" width="47.5%"><img src="images/2.png" width="50%">
 
 
 **3. You can find all the records in Sheet1**
