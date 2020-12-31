@@ -27,6 +27,8 @@
 
 
 **3. You can find all the records in Sheet1**
+- Please use the built-in sort function to sort your records. You can sort by "companyName+positionTitle" in ascending order or "date" in descending order.
+- Be aware of selecting all the columns to prevent data inconsistency.
 ![3](images/3.png)
 
 
