@@ -15,7 +15,7 @@
 **2. Insert a new record**
 - There are 5 fields, the only one you should focus on is the first one.
 - I recommend using the company name concatenate to the position title for the first field. Like "apple-software developer".
-- The "method" field is a drop-down menu. You can choose the way to apply for a job.
+- The "method" field is a drop-down menu. You can choose the way of applying for a job.
 - You don't need to change the "date" field, the date will be generated automatically.
 - The "password" & "note" fields are optional.
 ![1](images/1.png)
@@ -38,7 +38,7 @@
 - "date" is Text
 - the rest of the fields are General
 
-**2. click "Developer Tab" and choose "Visual Basic", you will see the script.**
+**2. Click "Developer Tab" and choose "Visual Basic", you will see the script.**
 - Please check the Microsoft Docs to enable the Developer Tab.
 - If you have any questions, please email qiyunewATgmail.com.
 ![5](images/5.png)
