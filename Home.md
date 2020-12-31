@@ -19,13 +19,16 @@
 - You don't need to change the "date" field, the date will be generated automatically.
 - The "password" & "note" fields are optional.
 ![1](images/1.png)
+
 ![2](images/2.png)
+
 
 3. You can find all the records in Sheet1
 ![3](images/3.png)
 
+
 4. The script I wrote will check for possible duplicate "companyName+positionTitle" and pop up a warning.
-- No: ignore the duplication, insert a new record.
+- No: ignore the duplicate, insert a new record.
 - Cancel: insert nothing.
 - Yes: update the rest of the four fields.
 ![4](images/4.png)
