@@ -6,6 +6,9 @@
 - [Under the hood](#under-the-hood)
 ---
 ## User Manual
+**0. Please Enable Macros When the Message Bar Appears**
+- [Optional Settings](https://support.microsoft.com/en-us/office/enable-or-disable-macros-in-office-files-12b036fd-d140-4e74-b45e-16fed1a7e5c6)
+
 **1. There are 2 Sheets**
 
 - To check all the records, please go to Sheet1.
