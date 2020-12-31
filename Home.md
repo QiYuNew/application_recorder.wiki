@@ -1,7 +1,7 @@
 # Welcome to the User Manual for Job Application Recorder!
 ## [Download Now](../blob/master/book1.xlsm)
 
-### - If you just want to know how to use it, please go through the User Manual.
+### - If you want to know how to use it, please just go through the User Manual.
 - [User Manual](#user-manual)
 - [Under the hood](#under-the-hood)
 ---
