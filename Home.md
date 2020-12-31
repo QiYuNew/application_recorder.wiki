@@ -32,7 +32,7 @@
 - Cancel: insert nothing.
 - Yes: update the rest of the four fields.
 ![4](images/4.png)
-
+---
 ## Under the hood
 1. The formats of the 5 input fields in Sheet2
 - "date" is Text
