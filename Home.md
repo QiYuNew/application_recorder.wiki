@@ -21,7 +21,7 @@
 - The "method" field is a drop-down menu. You can choose the way of applying for a job.
 - You don't need to change the "date" field, the date will be generated automatically. The format for "date" is text/string, feel free to paste your old records. There is no date-converting issue.
 - The "password" & "note" fields are optional.
-![1](images/1.png =250x) ![2](images/2.png =250x)
+![1](images/1.png | width=100) ![2](images/2.png | width=100)
 
 
 **3. You can find all the records in Sheet1**
