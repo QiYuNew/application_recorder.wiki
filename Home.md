@@ -5,5 +5,6 @@
 - [Under the hood](#under-the-hood)
 ---
 ## User Manual
+![Home](images/1.png)
 
 ## Under the hood
