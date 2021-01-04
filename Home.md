@@ -1,4 +1,5 @@
 # Welcome to the User Manual for Job Application Recorder!
+### This is an Excel based form with convenient input fields.
 ## [Download Now](../blob/master/book1.xlsm)
 
 ### - If you want to know how to use it, please just go through the User Manual.
